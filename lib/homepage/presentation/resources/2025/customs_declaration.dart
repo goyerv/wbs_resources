@@ -106,7 +106,7 @@ class _CustomsDeclarationState extends State<CustomsDeclaration> {
                           Icon(Icons.calendar_today_outlined, size: 14, color: Colors.grey),
                           SizedBox(width: 4),
                           Text(
-                            'June 4, 2025 • 4 min read',
+                            'June 4th, 2025 • 4 min read',
                             style: TextStyle(color: Colors.grey, fontSize: 12),
                           ),
                         ],

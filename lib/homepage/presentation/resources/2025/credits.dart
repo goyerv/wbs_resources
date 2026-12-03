@@ -108,7 +108,7 @@ class _CreditsState extends State<Credits> {
                           SizedBox(width: 4),
                           
                           Text(
-                            'November 4, 2025 • 5 min read',
+                            'November 4th, 2025 • 5 min read',
                             style: TextStyle(color: Colors.grey, fontSize: 12),
                           ),
                         
