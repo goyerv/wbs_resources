@@ -108,7 +108,7 @@ class _ThingsYouShouldKnowAsARunnerState extends State<ThingsYouShouldKnowAsARun
                           Icon(Icons.calendar_today_outlined, size: 14, color: Colors.grey),
                           SizedBox(width: 4),
                           Text(
-                            'August 18, 2025 • 5 min read',
+                            'August 18th, 2025 • 5 min read',
                             style: TextStyle(color: Colors.grey, fontSize: 12),
                           ),
                         ],

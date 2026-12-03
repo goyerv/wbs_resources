@@ -9,6 +9,7 @@
 
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import 'package:goyerv_resources_website/homepage/presentation/resources/2025/credits.dart';
 import 'homepage/presentation/resources/2025/best_practices.dart';
 import 'homepage/presentation/resources/2025/building_a_personal_brand.dart';
 import 'homepage/presentation/resources/2025/contraband.dart';
@@ -19,6 +20,9 @@ import 'homepage/presentation/resources/2025/prohibited_requests.dart';
 import 'homepage/presentation/resources/2025/reviews_and_ratings.dart';
 import 'homepage/presentation/resources/2025/things_you_should_know_as_a_runner.dart';
 import 'homepage/presentation/resources/2025/unfinished_requests.dart';
+import 'homepage/presentation/resources/2026/protecting_fragile_and_high_value_items.dart';
+import 'homepage/presentation/resources/2026/rail_luggage_rules.dart';
+import 'homepage/presentation/resources/2026/spotting_counterfeits.dart';
 import 'homepage/presentation/states/homepage.dart';
 import 'web_core/themes/dark/theme_dark.dart';
 import 'web_core/themes/light/theme_light.dart';
@@ -86,6 +90,35 @@ class _GoyervResourcesState extends State<GoyervResources> {
 
               case "handling-uncompleted-requests":
                 return const UnfinishedRequests();
+
+              case "credits":
+                return const Credits();
+
+              case "credits":
+                return const Credits();
+
+              default:
+                return const Homepage();
+            }
+
+          }
+        ),
+      
+        GoRoute(
+          path: '/2026/:path',
+          builder: (context, state) {
+           
+            final path = state.pathParameters['path'];
+
+            switch (path) {
+              case "protecting-fragile-and-high-value-items":
+                return const FragileItems();
+
+              case "rail-luggage-rules":
+                return const RailLuggage();
+
+              case "spotting-counterfeits":
+                return const SpottingCounterfeits();
 
               default:
                 return const Homepage();
